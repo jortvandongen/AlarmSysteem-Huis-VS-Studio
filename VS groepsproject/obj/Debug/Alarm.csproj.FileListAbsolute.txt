@@ -1,0 +1,33 @@
+C:\Users\DC\Desktop\Documenttie5\Alarm\bin\Debug\Alarm.exe.config
+C:\Users\DC\Desktop\Documenttie5\Alarm\bin\Debug\Alarm.exe
+C:\Users\DC\Desktop\Documenttie5\Alarm\bin\Debug\Alarm.pdb
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.csproj.AssemblyReference.cache
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.SmartAlarmSystem.resources
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.Properties.Resources.resources
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.csproj.GenerateResource.cache
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.csproj.CoreCompileInputs.cache
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.exe
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.pdb
+C:\Users\DC\Desktop\Documenttie5\Alarm\obj\Debug\Alarm.exe.config
+C:\Users\jortj\Documents\VS groepsproject\bin\Debug\Alarm.exe.config
+C:\Users\jortj\Documents\VS groepsproject\bin\Debug\Alarm.exe
+C:\Users\jortj\Documents\VS groepsproject\bin\Debug\Alarm.pdb
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.csproj.AssemblyReference.cache
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.exe.config
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.SmartAlarmSystem.resources
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.Properties.Resources.resources
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.csproj.GenerateResource.cache
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.csproj.CoreCompileInputs.cache
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.exe
+C:\Users\jortj\Documents\VS groepsproject\obj\Debug\Alarm.pdb
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\bin\Debug\Alarm.exe.config
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\bin\Debug\Alarm.exe
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\bin\Debug\Alarm.pdb
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.csproj.AssemblyReference.cache
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.exe.config
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.SmartAlarmSystem.resources
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.Properties.Resources.resources
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.csproj.GenerateResource.cache
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.csproj.CoreCompileInputs.cache
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.exe
+C:\Users\jortj\Documents\VS groepsproject 234\VS groepsproject\obj\Debug\Alarm.pdb
